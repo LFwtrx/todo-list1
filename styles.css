@@ -1,0 +1,77 @@
+
+
+body {
+  background-color: black;
+}
+
+h1 {
+  text-align: center;
+}
+
+a {
+  text-decoration: none ;
+  color: darkblue;
+  font-family: Arial, sans-serif;
+  transition: all 0.6s ease;
+}
+
+
+.todo-list>li {
+  background: linear-gradient(to bottom right, grey, lightgreen);
+  border-radius: 13px;
+  padding-right: 100px;
+  padding-left: 5px;
+  margin-top: 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.box {
+  padding: 20px;
+  margin: 20px auto;
+  width: 400px;
+  border-radius: 16px;
+  background: linear-gradient(to bottom right, pink, grey);
+  box-shadow: 0 8px 28px rgba(255, 255, 255, 0.4);
+}
+
+.todo-list {
+  list-style: none;
+  margin-top: 15px;
+  display: inline-block;
+  padding: 10px;
+  
+}
+
+.sub-item {
+  list-style: square;
+  margin-bottom: 30px;
+  margin-top: 5px;
+}
+
+a:hover {
+  color: darkviolet;
+  font-size: 14px;
+  text-shadow: 0 1px 2px violet;
+}
+
+a:active {
+  color: violet;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:focus {
+  outline: 3px solid darkviolet;
+}
+
+input:focus {
+  outline: 2px solid blue;
+}
+
+.todo-list li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
